@@ -9,6 +9,7 @@ You can view the Google Code Wiki at
 ## Articles
 
 * [Roadmap](wiki/Roadmap)
+* [ChangeLog](blob/master/CHANGELOG.md)
 * [Supported Operating Systems](wiki/Supported-Operating-Systems)
 * [Supported Browsers](wiki/Supported-Browsers)
 * [WHMCS Module](wiki/WHMCS-Module)
