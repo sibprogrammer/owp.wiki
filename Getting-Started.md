@@ -23,7 +23,7 @@ The most simple way to install OpenVZ Web Panel is to run the following command 
 
 > wget -O - http://ovz-web-panel.googlecode.com/svn/installer/ai.sh | sh
 
-There are other possible ways to install the Panel. See [[Installation]] page.
+There are other possible ways to install the Panel. See [Installation](blob/master/INSTALL.md) page.
 
 ## Usage
 
