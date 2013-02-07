@@ -8,8 +8,9 @@ You can view the Google Code Wiki at
 
 ## Articles
 
-* [Roadmap](wiki/Roadmap)
+* [Getting Started](wiki/GettingStarted)
 * [ChangeLog](blob/master/CHANGELOG.md)
+* [Roadmap](wiki/Roadmap)
 * [Supported Operating Systems](wiki/Supported-Operating-Systems)
 * [Supported Browsers](wiki/Supported-Browsers)
 * [WHMCS Module](wiki/WHMCS-Module)
