@@ -8,7 +8,7 @@ You can view the Google Code Wiki at
 
 ## Articles
 
-* [Getting Started](wiki/GettingStarted)
+* [Getting Started](wiki/Getting-Started)
 * [ChangeLog](blob/master/CHANGELOG.md)
 * [Roadmap](wiki/Roadmap)
 * [Supported Operating Systems](wiki/Supported-Operating-Systems)
