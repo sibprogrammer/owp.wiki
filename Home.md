@@ -7,6 +7,7 @@ Product website: http://owp.softunity.com.ru/
 * [Getting Started](wiki/Getting-Started)
 * [ChangeLog](blob/master/CHANGELOG.md)
 * [Roadmap](wiki/Roadmap)
+* [Knowledge Base](wiki/Knowledge-Base)
 * [Supported Operating Systems](wiki/Supported-Operating-Systems)
 * [Supported Browsers](wiki/Supported-Browsers)
 * [Installation](blob/master/INSTALL.md)
