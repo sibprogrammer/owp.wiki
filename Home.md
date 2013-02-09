@@ -14,4 +14,5 @@ Product website: http://owp.softunity.com.ru/
 * [WHMCS Module](wiki/WHMCS-Module)
 * [Configuration](wiki/Configuration)
 * [Database](wiki/Database)
+* [Contributors](wiki/Contributors)
 * [Links](wiki/Links)
