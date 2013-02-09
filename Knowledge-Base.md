@@ -70,6 +70,8 @@ ftp_proxy = http://your-proxy.com:3128/
 use_proxy = on
 ``
 
+***
+
 # Migration of DB fails / undefined method vswap
 
 ## Symtoms
