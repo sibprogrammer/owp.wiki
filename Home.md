@@ -12,5 +12,6 @@ Product website: http://owp.softunity.com.ru/
 * [Supported Browsers](wiki/Supported-Browsers)
 * [Installation](blob/master/INSTALL.md)
 * [WHMCS Module](wiki/WHMCS-Module)
+* [Configuration](wiki/Configuration)
 * [Database](wiki/Database)
 * [Links](wiki/Links)
