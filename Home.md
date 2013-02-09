@@ -11,6 +11,7 @@ Product website: http://owp.softunity.com.ru/
 * [Supported Operating Systems](wiki/Supported-Operating-Systems)
 * [Supported Browsers](wiki/Supported-Browsers)
 * [Installation](blob/master/INSTALL.md)
+* [Installation on Slackware](wiki/Installation-Slackware)
 * [WHMCS Module](wiki/WHMCS-Module)
 * [Configuration](wiki/Configuration)
 * [Database](wiki/Database)
