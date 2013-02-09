@@ -76,7 +76,7 @@ use_proxy = on
 
 After upgrading/installing OVZ Web Panel you'll get an error about undefined method `vswap` and syncing the HW nodes will fail.
 
-## Resolution
+## Resolution
 
 See https://github.com/sibprogrammer/owp/issues/20 for more details
 
