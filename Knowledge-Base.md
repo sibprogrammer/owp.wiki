@@ -69,21 +69,3 @@ http_proxy = http://your-proxy.com:3128/
 ftp_proxy = http://your-proxy.com:3128/
 use_proxy = on
 ``
-
-***
-
-# Migration of DB fails / undefined method vswap
-
-## Symtoms
-
-After upgrading/installing OVZ Web Panel you'll get an error about undefined method `vswap` and syncing the HW nodes will fail.
-
-## Resolution
-
-See https://github.com/sibprogrammer/owp/issues/20 for more details
-
-    gem install rake --version 0.8.7
-    gem uninstall rake --version 10.0.3
-
-    cd /opt/ovz-web-panel/
-    rake db:migrate RAILS_ENV="production"
