@@ -1,13 +1,8 @@
-## Version 2.1
-
-* Maintenance release.
-* Released: 2012-05-02.
-* Top priority: bugfixes.
-
 ## Version 2.2
 
 * Maintenance release.
-* Preliminary release date: 2013-02-??.
+* Released: 2013-02-09.
+* vSwap support, scheduled backups, bugfixes.
 
 ## Version 2.5
 
