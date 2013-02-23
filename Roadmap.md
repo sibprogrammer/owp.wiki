@@ -1,8 +1,8 @@
-## Version 2.2
+## Version 2.3
 
 * Maintenance release.
-* Released: 2013-02-09.
-* vSwap support, scheduled backups, bugfixes.
+* Released: 2013-02-23.
+* Bugfixes and security improvements.
 
 ## Version 2.5
 
