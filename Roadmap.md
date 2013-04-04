@@ -1,8 +1,8 @@
-## Version 2.3
+## Version 2.4
 
 * Maintenance release.
-* Released: 2013-02-23.
-* Bugfixes and security improvements.
+* Released: 2013-04-04.
+* Problem with empty charts was solved.
 
 ## Version 2.5
 
